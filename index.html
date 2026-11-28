@@ -57,7 +57,7 @@ function update(){
     document.getElementById("hours").textContent="0";
     document.getElementById("mins").textContent="0";
     document.getElementById("secs").textContent="0";
-    document.getElementById("joke").textContent="ALERT 🚨 Shaadi ka month aa gaya! Ab bhaagna mana hai 😂💍";
+    document.getElementById("joke").textContent="ALERT Shaadi ka month aa gaya! Ab bhaagna mana hai";
     return;
   }
   const d=Math.floor(diff/86400000); diff%=86400000;
@@ -71,9 +71,11 @@ function update(){
 
   const jokes=[
     "Rishta Abhi Loading Hai...",
+    "Lagta Hai Meri Wali Paida Hona Hi Bhul Gyi",
     "Abhi Bohat Time Hai... Tension Kis Baat Ki?",
     "Family Ko Abhi Notification Nahi Mili...",
-    "Countdown Chal Raha Hai..."
+    "Meri Wali Shayad Abhi Apni Ammi Ke Sath Cartoon Dekh Rahi Hai",
+    "Countdown Chal Raha Hai... Dulhan Ka Pata Nahi"
   ];
   document.getElementById("joke").textContent=jokes[Math.floor(Date.now()/5000)%jokes.length];
 }
